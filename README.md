@@ -1,6 +1,14 @@
-## Weather App (Take‑Home)
+## Weather App
 
 Run once after cloning:
+
+<img width="406" height="901" alt="image" src="https://github.com/user-attachments/assets/01c639d0-936f-4bba-baf5-70cc9f94ac1f" />
+
+
+<img width="409" height="904" alt="image" src="https://github.com/user-attachments/assets/3e19a346-824f-476b-a8bd-1e1037e68f60" />
+
+
+<img width="407" height="908" alt="image" src="https://github.com/user-attachments/assets/2c182b49-4cae-45fd-b37c-3b169484d8b2" />
 
 ```
 flutter pub get
